@@ -5,45 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VEXO - WEB DESIGN & DEVELOPMENT</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
   </head>
 
-  <body>
+  <body id="home">
     <header>
-      <nav>
+      <nav aria-label="Main">
         <a href="#home">VEXO</a>
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">Services</a></li>
+          <li><a href="#projects">Philosophy</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <a href="#contact">Get in Touch</a>
+        <a class="button" href="#contact">Get in Touch</a>
       </nav>
     </header>
 
     <main>
-      <section id="home">
+      <section class="hero">
         <div class="container">
-          <div>
-            <p>WEB DESIGN &amp; DEVELOPMENT</p>
+          <div class="hero-copy">
+            <p class="eyebrow">WEB DESIGN &amp; DEVELOPMENT</p>
             <h1>Modern websites <span>for real businesses.</span></h1>
             <p>
               We create modern, responsive websites that help your business
               stand out online.
             </p>
-            <a href="#contact">Get in Touch</a>
-            <a href="#projects">View Projects</a>
+            <a class="button" href="#contact">Get in Touch</a>
+            <a href="#about">Our Services</a>
           </div>
 
-          <div>
+          <div class="visual">
             <img
               src="images/hero-img.png"
-              alt="Laptop displaying the VEXO website"
+              width="1672" height="941"
+              alt="Laptop showing VEXO website code alongside the finished design"
             />
           </div>
         </div>
@@ -51,31 +46,39 @@
 
       <section id="about">
         <div class="container">
+          <p class="eyebrow">Our services</p>
           <h2>Everything you need online.</h2>
-<div class="service-cards">
-          <div>
-            <h3>Web Design</h3>
-            <p>Clean, modern designs that make a lasting impression.</p>
-          </div>
-
-          <div>
-            <h3>Development</h3>
-            <p>Solid, maintainable code built for performance and growth.</p>
-          </div>
-
-          <div>
-            <h3>Responsive Websites</h3>
-            <p>A seamless experience on desktop, tablet, and mobile.</p>
-          </div>
-
-          <div>
-            <h3>Ongoing Support</h3>
-            <p>
-              Reliable updates and help to keep your website running smoothly.
-            </p>
+          <div class="service-cards">
+            <div>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="32" height="32">
+                <path d="M3 4h18v14H3z M3 8h18 M9 8v10 M8 21h8" />
+              </svg>
+              <h3>Web Design</h3>
+              <p>Clean, modern designs that make a lasting impression.</p>
+            </div>
+            <div>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="32" height="32">
+                <path d="M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16" />
+              </svg>
+              <h3>Development</h3>
+              <p>Solid, maintainable code built for performance and growth.</p>
+            </div>
+            <div>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="32" height="32">
+                <path d="M11 17H2V4h18v4 M6 20h5 M8 17v3 M14 10h8v12h-8z M17.5 19.5h1" />
+              </svg>
+              <h3>Responsive Websites</h3>
+              <p>A seamless experience on desktop, tablet, and mobile.</p>
+            </div>
+            <div>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="32" height="32">
+                <path d="M3 13v-2a9 9 0 0 1 18 0v6a4 4 0 0 1-4 4h-5 M3 12h4v6H5a2 2 0 0 1-2-2z M21 12h-4v6h3.8" />
+              </svg>
+              <h3>Ongoing Support</h3>
+              <p>Reliable updates and help to keep your website running smoothly.</p>
+            </div>
           </div>
         </div>
-      </div>
       </section>
 
       <section id="projects">
@@ -90,13 +93,11 @@
 
       <section id="contact">
         <div class="container">
-            <div>
-          <h2>Let's build something great.</h2>
-          <p>
-            Have an idea in mind? Let's bring your next web project to life.
-          </p>
-</div>
-          <a href="#contact">Get in Touch</a>
+          <div>
+            <h2>Let's build something great.</h2>
+            <p>Have an idea in mind? Let's bring your next web project to life.</p>
+          </div>
+          <a class="button" href="#contact">Get in Touch</a>
         </div>
       </section>
     </main>
